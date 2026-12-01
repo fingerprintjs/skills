@@ -11,14 +11,14 @@
       "id": "ban-enforcement",
       "title": "Ban Enforcement",
       "group": "Protect your platform",
-      "summary": "A banned device stays banned with a new email",
+      "summary": "Prevent banned users from returning.",
       "requires": []
     },
     {
       "id": "chargeback-dispute",
       "title": "Chargeback Dispute",
       "group": "Protect your platform",
-      "summary": "Keep device evidence on every purchase for dispute responses",
+      "summary": "Provide device evidence to challenge fraud claims.",
       "requires": []
     }
   ]

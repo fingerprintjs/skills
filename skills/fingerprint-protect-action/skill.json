@@ -11,7 +11,7 @@
       "id": "web-scraping",
       "title": "Web Scraping",
       "group": "Protect your platform",
-      "summary": "Keep bad bots off content and listing routes, let real crawlers through",
+      "summary": "Block automated scraping of site content or data.",
       "requires": []
     }
   ]
