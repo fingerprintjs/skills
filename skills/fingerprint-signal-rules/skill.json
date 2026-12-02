@@ -21,5 +21,11 @@
       "summary": "Remember a visitor's preferences and location without a login",
       "requires": []
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/regional-pricing-use-case-tutorial.mdx",
+    "mintlify/docs/personalization-use-case-tutorial.mdx",
+    "mintlify/docs/smart-signals-reference.mdx"
   ]
 }

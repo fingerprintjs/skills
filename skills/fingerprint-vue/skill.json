@@ -4,5 +4,10 @@
   "role": "frontend",
   "frameworks": ["vue"],
   "packages": ["@fingerprint/vue"],
-  "envVars": ["FINGERPRINT_PUBLIC_API_KEY", "FINGERPRINT_REGION"]
+  "envVars": ["FINGERPRINT_PUBLIC_API_KEY", "FINGERPRINT_REGION"],
+  "sources": [
+    "mintlify/docs/vuejs.mdx",
+    "mintlify/reference/js-agent.mdx",
+    "mintlify/reference/js-agent-get-function.mdx"
+  ]
 }

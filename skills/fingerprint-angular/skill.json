@@ -4,5 +4,10 @@
   "role": "frontend",
   "frameworks": ["angular"],
   "packages": ["@fingerprint/angular"],
-  "envVars": ["FINGERPRINT_PUBLIC_API_KEY", "FINGERPRINT_REGION"]
+  "envVars": ["FINGERPRINT_PUBLIC_API_KEY", "FINGERPRINT_REGION"],
+  "sources": [
+    "mintlify/docs/angular.mdx",
+    "mintlify/reference/js-agent.mdx",
+    "mintlify/reference/js-agent-get-function.mdx"
+  ]
 }

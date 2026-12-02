@@ -6,5 +6,10 @@
   "getStartedStep": "protect-api-key",
   "frameworks": [],
   "packages": [],
-  "envVars": []
+  "envVars": [],
+  "sources": [
+    "mintlify/docs/request-filtering.mdx",
+    "mintlify/docs/ai-bot-filtering.mdx",
+    "mintlify/docs/search-bots-filtering.mdx"
+  ]
 }

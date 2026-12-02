@@ -14,5 +14,12 @@
       "summary": "Keep bad bots off content and listing routes, let real crawlers through",
       "requires": []
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/web-scraping-use-case-tutorial.mdx",
+    "mintlify/docs/suspect-score.mdx",
+    "mintlify/docs/bot-detection/overview.mdx",
+    "mintlify/docs/protecting-from-client-side-tampering.mdx"
   ]
 }

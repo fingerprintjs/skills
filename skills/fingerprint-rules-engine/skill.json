@@ -6,5 +6,8 @@
   "getStartedStep": "build-first-rule",
   "frameworks": [],
   "packages": [],
-  "envVars": []
+  "envVars": [],
+  "sources": [
+    "mintlify/docs/rules-engine.mdx"
+  ]
 }
