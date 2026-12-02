@@ -1,6 +1,6 @@
 ---
 name: fingerprint-one-per-device
-description: Allow something once per device using the Fingerprint visitor_id — stop coupon abuse and repeated promo code redemptions, welcome bonus abuse, new account fraud and free trial abuse (multi-accounting), and duplicate survey responses. Use when the user wants one signup, one redemption, one bonus, one vote, or one submission per device, or names one of those use cases.
+description: Allow something once per device using the Fingerprint visitor_id — stop coupon abuse and repeated promo code redemptions, welcome bonus abuse, free AI credit abuse (AI token abuse), new account fraud and free trial abuse (multi-accounting), and duplicate survey responses. Use when the user wants one signup, one redemption, one bonus, one credit grant, one vote, or one submission per device, or names one of those use cases.
 ---
 
 # Fingerprint — One per device
@@ -9,12 +9,13 @@ description: Allow something once per device using the Fingerprint visitor_id �
 `visitor_id` is the identifier that stays the same when the same person comes back with a new
 email in a fresh incognito window.
 
-**When to use.** Coupon and promo codes, welcome and signup bonuses, free trials and account
-creation limits, surveys, polls, votes, giveaways, referral rewards.
+**When to use.** Coupon and promo codes, welcome and signup bonuses, free AI credits, free trials
+and account creation limits, surveys, polls, votes, giveaways, referral rewards.
 
 > Docs: https://docs.fingerprint.com/docs/coupon-abuse-use-case-tutorial ·
 > https://docs.fingerprint.com/docs/new-account-fraud-use-case-tutorial ·
-> https://docs.fingerprint.com/docs/bonus-abuse-use-case-tutorial
+> https://docs.fingerprint.com/docs/bonus-abuse-use-case-tutorial ·
+> https://docs.fingerprint.com/docs/ai-token-abuse-use-case-tutorial
 
 ## Prerequisite
 `fingerprint-protect-action` has run and returned `visitorId`. Start from there.
@@ -48,11 +49,15 @@ CREATE UNIQUE INDEX accounts_once ON accounts (visitorId);
 | Coupon abuse | per coupon `code` | refuse: "Coupon has already been redeemed." | — |
 | New account fraud | global, one account per device | refuse with the generic signup failure | — |
 | Bonus abuse | global, one bonus per device | **degrade**: create the account, withhold the bonus. A high Suspect Score also withholds the bonus instead of blocking signup | — |
+| AI token abuse | global, one credit grant per device | **degrade**: create the account with no free credits: "Free credits have already been used on this device. Upgrade to keep going." A high Suspect Score withholds the credits and asks for a card to unlock them | — |
 | Survey fraud | per survey | refuse: "Duplicate survey submission." | `email` **or** `visitorId` |
 
-The bonus-abuse variant is the one to copy when blocking would cost you real customers: the
-`bonusGranted` flag is only set when the bonus was actually paid, so a withheld bonus does not
-block a later legitimate claim from the same device.
+The bonus-abuse and AI-token variants are the ones to copy when blocking would cost you real
+customers: the `bonusGranted` flag (or the credits amount) is only set when the perk was actually
+paid, so a withheld perk does not block a later legitimate claim from the same device. Store
+`visitorId` on every account either way, so support can review accounts created on one device.
+For AI credits, run the same check where a prompt is sent too, so a daily allowance cannot be
+reset by switching accounts.
 
 ## Reference
 `snippets/one-per-device.js`:

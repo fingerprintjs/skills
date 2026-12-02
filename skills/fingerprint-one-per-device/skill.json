@@ -29,6 +29,13 @@
       "requires": ["fingerprint-protect-action"]
     },
     {
+      "id": "ai-token-abuse",
+      "title": "AI Token Abuse",
+      "group": "Grow your revenue",
+      "summary": "Limit free AI credits to one grant per device.",
+      "requires": ["fingerprint-protect-action"]
+    },
+    {
       "id": "survey-fraud",
       "title": "Survey Fraud",
       "group": "Grow your revenue",
