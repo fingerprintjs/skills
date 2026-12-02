@@ -21,5 +21,10 @@
       "summary": "Cap how many devices can use one paid account",
       "requires": ["fingerprint-protect-action"]
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/account-takeover-use-case-tutorial.mdx",
+    "mintlify/docs/account-sharing-use-case-tutorial.mdx"
   ]
 }

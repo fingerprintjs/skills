@@ -21,5 +21,10 @@
       "summary": "Keep device evidence on every purchase for dispute responses",
       "requires": []
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/ban-enforcement-use-case-tutorial.mdx",
+    "mintlify/docs/chargeback-dispute-use-case-tutorial.mdx"
   ]
 }

@@ -42,5 +42,13 @@
       "summary": "Cap verification codes sent per device",
       "requires": ["fingerprint-protect-action"]
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/credential-stuffing-use-case-tutorial.mdx",
+    "mintlify/docs/card-testing-use-case-tutorial.mdx",
+    "mintlify/docs/sms-pumping-use-case-tutorial.mdx",
+    "mintlify/docs/loan-fraud-use-case-tutorial.mdx",
+    "mintlify/docs/paywall-use-case-tutorial.mdx"
   ]
 }

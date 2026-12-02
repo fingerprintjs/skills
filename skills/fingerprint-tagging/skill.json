@@ -6,5 +6,8 @@
   "getStartedStep": "tag-event",
   "frameworks": [],
   "packages": [],
-  "envVars": []
+  "envVars": [],
+  "sources": [
+    "mintlify/docs/tagging-information.mdx"
+  ]
 }

@@ -6,5 +6,9 @@
   "getStartedStep": "first-party-deployment",
   "frameworks": [],
   "packages": [],
-  "envVars": ["FINGERPRINT_ENDPOINTS"]
+  "envVars": ["FINGERPRINT_ENDPOINTS"],
+  "sources": [
+    "mintlify/docs/custom-subdomain-setup.mdx",
+    "mintlify/docs/protecting-the-javascript-agent-from-adblockers.mdx"
+  ]
 }

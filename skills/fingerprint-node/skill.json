@@ -4,5 +4,11 @@
   "role": "backend",
   "frameworks": ["express"],
   "packages": ["@fingerprint/node-sdk", "dotenv"],
-  "envVars": ["FINGERPRINT_SECRET_API_KEY", "FINGERPRINT_REGION"]
+  "envVars": ["FINGERPRINT_SECRET_API_KEY", "FINGERPRINT_REGION"],
+  "sources": [
+    "mintlify/docs/node-server-quickstart.mdx",
+    "mintlify/reference/node-server-sdk.mdx",
+    "mintlify/reference/server-api-get-event.mdx",
+    "mintlify/docs/protecting-from-client-side-tampering.mdx"
+  ]
 }

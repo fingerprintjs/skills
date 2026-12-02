@@ -35,5 +35,13 @@
       "summary": "One response per device per survey",
       "requires": ["fingerprint-protect-action"]
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/coupon-abuse-use-case-tutorial.mdx",
+    "mintlify/docs/new-account-fraud-use-case-tutorial.mdx",
+    "mintlify/docs/bonus-abuse-use-case-tutorial.mdx",
+    "mintlify/docs/survey-fraud-use-case-tutorial.mdx",
+    "mintlify/docs/ai-token-abuse-use-case-tutorial.mdx"
   ]
 }
