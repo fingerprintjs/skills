@@ -51,9 +51,11 @@ jobs:
 
       - name: Draft the skill edits
         if: steps.diff.outputs.changed == 'true' && env.HAS_ANTHROPIC_KEY == 'true'
-        uses: anthropics/claude-code-action@v1
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
         with:
           anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Without it the action asks GitHub for an OIDC token to use the Claude app, which this repo doesn't install.
+          github_token: ${{ secrets.GITHUB_TOKEN }}
           prompt: 'Read .docs-sync/brief.md and do what it says.'
           claude_args: '--allowedTools "Read,Glob,Grep,Edit,Write" --max-turns 60'
 
