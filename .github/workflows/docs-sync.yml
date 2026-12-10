@@ -1,0 +1,78 @@
+name: Sync skills with docs changes
+
+# fingerprintjs/docs sends `docs-changed` on every push to its main (see its notify-skills
+# workflow); scripts/docs-sync.mjs works out whether a page any skill lists as a source changed
+# since docs-sync.lock.json, and if so a draft PR carries the diff, the moved lock and the agent's
+# edits. Run by hand to sync to main or a given docs commit.
+on:
+  repository_dispatch:
+    types: [docs-changed]
+  workflow_dispatch:
+    inputs:
+      commit:
+        description: 'fingerprintjs/docs commit to sync to (default: main)'
+        required: false
+
+concurrency:
+  group: docs-sync
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      # Secrets cannot be read in `if`; this carries whether the agent step can run.
+      HAS_ANTHROPIC_KEY: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      # The docs repo is private: DOCS_READ_TOKEN needs contents:read on fingerprintjs/docs. Full
+      # history, so the lock commit is there to diff against.
+      - name: Check out the docs at the commit to sync to
+        uses: actions/checkout@v4
+        with:
+          repository: fingerprintjs/docs
+          ref: ${{ github.event.client_payload.commit || inputs.commit || 'main' }}
+          token: ${{ secrets.DOCS_READ_TOKEN }}
+          path: .docs
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Find the skills whose source pages changed
+        id: diff
+        run: node scripts/docs-sync.mjs --docs .docs
+
+      - name: Draft the skill edits
+        if: steps.diff.outputs.changed == 'true' && env.HAS_ANTHROPIC_KEY == 'true'
+        uses: anthropics/claude-code-action@d305b0f28abc435c6c13fb5a49abec683fbfc74f # v1.0.296
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          # Without it the action asks GitHub for an OIDC token to use the Claude app, which this repo doesn't install.
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          prompt: 'Read .docs-sync/brief.md and do what it says.'
+          claude_args: '--allowedTools "Read,Glob,Grep,Edit,Write" --max-turns 60'
+
+      - name: Add the agent's notes to the PR body
+        if: steps.diff.outputs.changed == 'true' && hashFiles('.docs-sync/notes.md') != ''
+        run: printf '\n## Agent notes\n\n%s\n' "$(cat .docs-sync/notes.md)" >> .docs-sync/pr-body.md
+
+      - name: Open or update the sync PR
+        if: steps.diff.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@5f6978faf089d4d20b00c7766989d076bb2fc7f1 # v8.1.1
+        with:
+          branch: docs-sync
+          delete-branch: true
+          draft: true
+          commit-message: 'docs-sync: ${{ steps.diff.outputs.title }}'
+          title: 'Docs changed: ${{ steps.diff.outputs.title }}'
+          body-path: .docs-sync/pr-body.md
+          add-paths: |
+            skills/**
+            docs-sync.lock.json
