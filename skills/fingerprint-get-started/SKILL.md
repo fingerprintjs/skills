@@ -122,7 +122,7 @@ where to change it, rather than enabling enforcement the user has not asked for.
 | Web scraping | `fingerprint-protect-action` (`route: 'content'`) | `fingerprint-velocity-limits` for a per-device page cap |
 | Credential stuffing, card testing, SMS pumping, loan fraud | `fingerprint-protect-action` | `fingerprint-velocity-limits` |
 | Paywall, metered free articles | `fingerprint-protect-action` (`route: 'content'`) | `fingerprint-velocity-limits` |
-| Coupon / promo abuse, bonus abuse, new account or trial fraud, survey fraud | `fingerprint-protect-action` | `fingerprint-one-per-device` |
+| Coupon / promo abuse, bonus abuse, free AI credit abuse, new account or trial fraud, survey fraud | `fingerprint-protect-action` | `fingerprint-one-per-device` |
 | Account takeover, unknown-device login, account sharing | `fingerprint-protect-action` | `fingerprint-device-account-binding` |
 | Ban enforcement, banned users returning | `fingerprint-visitor-records` | — (the tutorial skips the bot check) |
 | Chargeback disputes, device evidence | `fingerprint-visitor-records` | — (no gate; evidence only) |

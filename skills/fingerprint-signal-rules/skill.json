@@ -11,14 +11,14 @@
       "id": "regional-pricing",
       "title": "Regional Pricing",
       "group": "Grow your revenue",
-      "summary": "Price by real location; refuse local discounts behind a VPN",
+      "summary": "Stop users exploiting cheaper regional prices.",
       "requires": ["fingerprint-protect-action"]
     },
     {
       "id": "personalization",
       "title": "Personalization",
       "group": "Grow your revenue",
-      "summary": "Remember a visitor's preferences and location without a login",
+      "summary": "Personalize the user experience for any visitor.",
       "requires": []
     }
   ],

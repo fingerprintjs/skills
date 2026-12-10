@@ -115,7 +115,7 @@ The `fingerprint-get-started` skill ties these together: it detects your stack a
 | --- | --- |
 | `fingerprint-protect-action` | The shared gate (bot + Suspect Score) on a login, checkout, form, or content route; web scraping; "block bots on my login" |
 | `fingerprint-velocity-limits` | Credential stuffing, card testing, SMS pumping, loan fraud, metered paywalls |
-| `fingerprint-one-per-device` | Coupon abuse, bonus abuse, new account fraud, survey fraud |
+| `fingerprint-one-per-device` | Coupon abuse, bonus abuse, AI token abuse, new account fraud, survey fraud |
 | `fingerprint-device-account-binding` | Account takeover (step up on an unknown device), account sharing (cap devices per account) |
 | `fingerprint-visitor-records` | Ban enforcement, chargeback disputes |
 | `fingerprint-signal-rules` | Regional pricing, geo restriction, personalization, timezone / datacenter / mobile integrity / velocity |
