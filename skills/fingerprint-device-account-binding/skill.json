@@ -12,6 +12,7 @@
       "title": "Account Takeover",
       "group": "Protect your users",
       "summary": "Detect and block attackers from hijacking accounts.",
+      "page": "mintlify/docs/account-takeover-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -19,6 +20,7 @@
       "title": "Account Sharing",
       "group": "Grow your revenue",
       "summary": "Stop multiple users accessing one paid account.",
+      "page": "mintlify/docs/account-sharing-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     }
   ],

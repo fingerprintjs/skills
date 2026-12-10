@@ -12,6 +12,7 @@
       "title": "Web Scraping",
       "group": "Protect your platform",
       "summary": "Block automated scraping of site content or data.",
+      "page": "mintlify/docs/web-scraping-use-case-tutorial.mdx",
       "requires": []
     }
   ],

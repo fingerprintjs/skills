@@ -130,15 +130,11 @@ adding the provider and identification calls on the client, and the verification
 server, all matched to your existing code style. Each skill links the docs page it's based on, so
 you (or the assistant) can check any claim at the source.
 
-### Staying in sync with the docs
+### Docs sources
 
 Each `skill.json` lists the docs pages the skill was built from (`sources`, paths in the
-[docs repo](https://github.com/fingerprintjs/docs)), and `docs-sync.lock.json` records the docs
-commit the skills were last synced to. When a push to the docs' main changes one of those pages,
-the docs repo notifies this one and the `docs-sync` workflow opens a draft PR: the docs diff, the
-lock moved forward, and the affected skills edited by an agent against that diff for a human to
-review. `scripts/docs-sync.mjs` does the matching; run the workflow by hand to sync to a given
-docs commit.
+[docs repo](https://github.com/fingerprintjs/docs)); a use-case skill lists each use case's tutorial
+page as `page`, so each use case maps to exactly one docs page.
 
 ## MCP Server
 

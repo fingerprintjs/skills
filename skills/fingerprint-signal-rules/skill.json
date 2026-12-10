@@ -12,6 +12,7 @@
       "title": "Regional Pricing",
       "group": "Grow your revenue",
       "summary": "Stop users exploiting cheaper regional prices.",
+      "page": "mintlify/docs/regional-pricing-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -19,6 +20,7 @@
       "title": "Personalization",
       "group": "Grow your revenue",
       "summary": "Personalize the user experience for any visitor.",
+      "page": "mintlify/docs/personalization-use-case-tutorial.mdx",
       "requires": []
     }
   ],

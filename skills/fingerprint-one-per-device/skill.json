@@ -12,6 +12,7 @@
       "title": "Coupon Abuse",
       "group": "Grow your revenue",
       "summary": "Prevent repeated or automated coupon redemption.",
+      "page": "mintlify/docs/coupon-abuse-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -19,6 +20,7 @@
       "title": "New Account Fraud",
       "group": "Grow your revenue",
       "summary": "Block repeat signups and trial abuse.",
+      "page": "mintlify/docs/new-account-fraud-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -26,6 +28,7 @@
       "title": "Bonus Abuse",
       "group": "Grow your revenue",
       "summary": "Limit welcome bonuses to one per player.",
+      "page": "mintlify/docs/bonus-abuse-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -33,6 +36,7 @@
       "title": "AI Token Abuse",
       "group": "Grow your revenue",
       "summary": "Limit free AI credits to one grant per device.",
+      "page": "mintlify/docs/ai-token-abuse-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -40,6 +44,7 @@
       "title": "Survey Fraud",
       "group": "Grow your revenue",
       "summary": "Prevent survey fraud and abuse.",
+      "page": "mintlify/docs/survey-fraud-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     }
   ],
