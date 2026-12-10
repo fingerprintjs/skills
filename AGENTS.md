@@ -46,7 +46,8 @@ restatement of them).
   All are reached via `/get-started` or auto-loaded by their `description`.
 - A `use-case` skill's `skill.json` lists the docs use cases it covers in `useCases`: `id` (the
   tutorial slug), `title`, `group` (`Protect your users` | `Grow your revenue` | `Protect your
-  platform`), a one-line `summary`, and `requires` (skill ids to install alongside, usually
+  platform`), a one-line `summary`, `page` (its tutorial in the docs repo, also in `sources`), and
+  `requires` (skill ids to install alongside, usually
   `fingerprint-protect-action`). The CLI builds its use-case menu from these entries and installs
   the skill plus its `requires`; the routing table in `fingerprint-get-started` is the same mapping
   for agents that read markdown. Keep the two in sync.

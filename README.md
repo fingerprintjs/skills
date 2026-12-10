@@ -130,6 +130,12 @@ adding the provider and identification calls on the client, and the verification
 server, all matched to your existing code style. Each skill links the docs page it's based on, so
 you (or the assistant) can check any claim at the source.
 
+### Docs sources
+
+Each `skill.json` lists the docs pages the skill was built from (`sources`, paths in the
+[docs repo](https://github.com/fingerprintjs/docs)); a use-case skill lists each use case's tutorial
+page as `page`, so each use case maps to exactly one docs page.
+
 ## MCP Server
 
 The Claude Code and Cursor plugins bundle Fingerprint's remote

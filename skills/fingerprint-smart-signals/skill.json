@@ -6,5 +6,12 @@
   "getStartedStep": "access-detailed-insights",
   "frameworks": [],
   "packages": [],
-  "envVars": ["FINGERPRINT_SECRET_API_KEY", "FINGERPRINT_REGION"]
+  "envVars": ["FINGERPRINT_SECRET_API_KEY", "FINGERPRINT_REGION"],
+  "sources": [
+    "mintlify/docs/smart-signals-reference.mdx",
+    "mintlify/docs/suspect-score.mdx",
+    "mintlify/docs/bot-detection/overview.mdx",
+    "mintlify/docs/ai-agents.mdx",
+    "mintlify/reference/server-api-get-event.mdx"
+  ]
 }

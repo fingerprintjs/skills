@@ -12,6 +12,7 @@
       "title": "Ban Enforcement",
       "group": "Protect your platform",
       "summary": "Prevent banned users from returning.",
+      "page": "mintlify/docs/ban-enforcement-use-case-tutorial.mdx",
       "requires": []
     },
     {
@@ -19,7 +20,13 @@
       "title": "Chargeback Dispute",
       "group": "Protect your platform",
       "summary": "Provide device evidence to challenge fraud claims.",
+      "page": "mintlify/docs/chargeback-dispute-use-case-tutorial.mdx",
       "requires": []
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/ban-enforcement-use-case-tutorial.mdx",
+    "mintlify/docs/chargeback-dispute-use-case-tutorial.mdx"
   ]
 }

@@ -12,6 +12,7 @@
       "title": "Credential Stuffing",
       "group": "Protect your users",
       "summary": "Stop automated logins using stolen credentials.",
+      "page": "mintlify/docs/credential-stuffing-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -19,6 +20,7 @@
       "title": "Card Testing",
       "group": "Protect your users",
       "summary": "Reduce fraud. Increase real payments.",
+      "page": "mintlify/docs/card-testing-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -26,6 +28,7 @@
       "title": "Loan Fraud",
       "group": "Protect your users",
       "summary": "Identify risky devices during loan applications.",
+      "page": "mintlify/docs/loan-fraud-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -33,6 +36,7 @@
       "title": "Paywall Enforcement",
       "group": "Grow your revenue",
       "summary": "Block free access to premium content.",
+      "page": "mintlify/docs/paywall-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     },
     {
@@ -40,7 +44,16 @@
       "title": "SMS Pumping",
       "group": "Grow your revenue",
       "summary": "Prevent automated SMS abuse that drives carrier costs.",
+      "page": "mintlify/docs/sms-pumping-use-case-tutorial.mdx",
       "requires": ["fingerprint-protect-action"]
     }
+  ],
+  "sources": [
+    "mintlify/docs/use-case-tutorials-overview.mdx",
+    "mintlify/docs/credential-stuffing-use-case-tutorial.mdx",
+    "mintlify/docs/card-testing-use-case-tutorial.mdx",
+    "mintlify/docs/sms-pumping-use-case-tutorial.mdx",
+    "mintlify/docs/loan-fraud-use-case-tutorial.mdx",
+    "mintlify/docs/paywall-use-case-tutorial.mdx"
   ]
 }
